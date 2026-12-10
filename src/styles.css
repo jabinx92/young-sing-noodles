@@ -6,3 +6,6 @@
 /* Secondary product imagery and encoding-safe list marker */
 .product-photo{background-image:url('/noodle-portions.png')}
 .product-copy li:before{content:'\\2014'}
+
+/* Simple line marker avoids character-encoding differences across hosts */
+.product-copy li:before{content:'';display:inline-block;width:14px;height:2px;background:var(--red);vertical-align:middle}
