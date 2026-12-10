@@ -9,3 +9,8 @@
 
 /* Simple line marker avoids character-encoding differences across hosts */
 .product-copy li:before{content:'';display:inline-block;width:14px;height:2px;background:var(--red);vertical-align:middle}
+
+/* Final marker implementation: no generated text, so no Unicode can render */
+.product-copy li{position:relative;padding-left:28px}
+.product-copy li:before{content:none!important;display:none!important}
+.product-copy li:after{content:'';position:absolute;left:0;top:50%;width:14px;height:2px;background:var(--red);transform:translateY(-50%)}
