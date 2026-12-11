@@ -14,3 +14,10 @@
 .product-copy li{position:relative;padding-left:28px}
 .product-copy li:before{content:none!important;display:none!important}
 .product-copy li:after{content:'';position:absolute;left:0;top:50%;width:14px;height:2px;background:var(--red);transform:translateY(-50%)}
+
+.language{display:inline-flex;align-items:center;gap:7px;background:transparent;color:#fff;border:1px solid #555;padding:9px 12px;font:600 14px 'DM Sans',sans-serif;cursor:pointer}
+.language:hover{border-color:var(--gold);color:var(--gold)}
+.language svg{width:17px;height:17px}
+html[lang="zh-Hans"] body{font-family:'DM Sans','Microsoft YaHei','PingFang SC',sans-serif}
+html[lang="zh-Hans"] h1,html[lang="zh-Hans"] h2,html[lang="zh-Hans"] h3{font-family:'Microsoft YaHei','PingFang SC','DM Sans',sans-serif;font-weight:700;letter-spacing:-.02em}
+@media(max-width:850px){.language{justify-content:center;width:100%}}
